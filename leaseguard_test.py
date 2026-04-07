@@ -1,9 +1,15 @@
+import os
 from google import genai
+from dotenv import load_dotenv
 
-client = genai.Client(api_key="secret")
+load_dotenv()
+
+api_key = os.getenv("GOOGLE_API_KEY")
+
+client = genai.Client(api_key=api_key)
 
 response = client.models.generate_content(
-    model="gemini-2.5-flash",
+    model="gemini-2.0-flash", 
     contents="You are LeaseGuard, a tenant protection agent for NYC renters. Say hello in Hindi, English, and Spanish and briefly introduce yourself."
 )
 
