@@ -1,6 +1,6 @@
 from google import genai
 
-client = genai.Client(api_key="AIzaSyAPJ46f_k9EHLFCRtZYMC_g1Lbyvk4o7U8")
+client = genai.Client(api_key="secret")
 
 response = client.models.generate_content(
     model="gemini-2.5-flash",
